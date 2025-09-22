@@ -1,0 +1,15 @@
+-- CREATE TABLE supplier(
+-- SNO TEXT PRIMARY KEY,
+-- SNAME TEXT,
+-- STATUS INTEGER,
+-- CITY TEXT
+-- );
+
+-- INSERT INTO  supplier (SNO, SNAME, STATUS ,CITY) VALUES
+-- ('S1','RAYYAN','10','LONDON'),
+-- ('S2','HUNAIN','20','AMERICA'),
+-- ('S3','HUZAIFA','30','CANADA'),
+-- ('S4','ABDULLAH','40','EUROPE'),
+-- ('S5','KUMAIL','50','ENGLAND');
+
+SELECT * FROM supplier;
